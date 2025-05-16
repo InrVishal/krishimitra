@@ -1,10 +1,12 @@
 {
-  "/news/page": "app/news/page.js",
   "/page": "app/page.js",
-  "/weather/page": "app/weather/page.js",
-  "/farmer/page": "app/farmer/page.js",
+  "/about/page": "app/about/page.js",
   "/call-center/page": "app/call-center/page.js",
-  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/consumer/products/page": "app/consumer/products/page.js",
+  "/consumer/cart/page": "app/consumer/cart/page.js",
+  "/consumer/page": "app/consumer/page.js",
+  "/farmer/page": "app/farmer/page.js",
   "/loans/page": "app/loans/page.js",
-  "/about/page": "app/about/page.js"
+  "/contact/page": "app/contact/page.js",
+  "/weather/page": "app/weather/page.js"
 }
